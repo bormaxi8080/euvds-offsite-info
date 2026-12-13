@@ -1,0 +1,11 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, sans-serif;
+  line-height: 1.65;
+}
+main {
+  max-inline-size: 42rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 5vw, 3rem);
+}
+h1 { line-height: 1.2; }
