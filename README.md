@@ -1,5 +1,7 @@
 # euvds offsite backup
 
+[![Buy Me a Coffee](buy-me-a-coffee.svg)](https://buymeacoffee.com/osintech)
+
 This repository publishes the homepage and privacy policy for a personal application that stores encrypted backup copies in Google Drive.
 
 - [Homepage](https://bormaxi8080.github.io/euvds-offsite-info/)
